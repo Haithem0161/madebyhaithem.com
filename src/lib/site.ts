@@ -4,7 +4,7 @@ export const siteConfig = {
   shortName: "Haithem Mustafa Portfolio",
   role: "Full Stack Engineer",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://madebyhaithem.com",
-  cvHref: { en: "/Haithem Mustafa CV.pdf", ar: "/Haithem Mustafa CV (Arabic).pdf" },
+  cvHref: { en: "/Haithem Mustafa CV.pdf", ar: "/Haithem Mustafa CV Arabic.pdf" },
   email: "haithem.m.nadhir@gmail.com",
   phone: "+964 771 001 5981",
   phoneHref: "tel:+9647710015981",

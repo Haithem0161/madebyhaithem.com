@@ -56,7 +56,7 @@ python3 -I scripts/relief.py public/logo-dark.png public/relief   # regenerate t
 │   ├── relief/                        # wall tiles: tile-{a,b,c}{,-half,-mask,-static}.webp (scripts/relief.py)
 │   ├── projects/<slug>/               # case-study screenshots (webp), listed in projects.ts `shots`
 │   ├── Haithem Mustafa CV.pdf         # CV download, English (built by `pnpm cv` from cv/)
-│   └── Haithem Mustafa CV (Arabic).pdf  # CV download, Arabic (siteConfig.cvHref[locale])
+│   └── Haithem Mustafa CV Arabic.pdf  # CV download, Arabic (siteConfig.cvHref[locale])
 ├── next.config.ts                     # withNextIntl plugin + optimizePackageImports + transpilePackages: three
 ├── postcss.config.mjs                 # @tailwindcss/postcss
 ├── components.json                    # shadcn/ui (base-nova, RTL, RSC)

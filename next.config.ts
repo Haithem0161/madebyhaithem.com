@@ -24,13 +24,21 @@ const nextConfig: NextConfig = {
   },
   transpilePackages: ["three"],
   async redirects() {
-    return Object.entries(renamedProjects).flatMap(([from, to]) =>
-      ["", "/ar"].map((prefix) => ({
-        source: `${prefix}/projects/${from}`,
-        destination: `${prefix}/projects/${to}`,
+    return [
+      // The Arabic CV's old name. Next matches the path as sent, so take its brackets plain or encoded.
+      {
+        source: "/Haithem%20Mustafa%20CV%20(\\(|%28)Arabic(\\)|%29).pdf",
+        destination: "/Haithem%20Mustafa%20CV%20Arabic.pdf",
         permanent: true,
-      })),
-    );
+      },
+      ...Object.entries(renamedProjects).flatMap(([from, to]) =>
+        ["", "/ar"].map((prefix) => ({
+          source: `${prefix}/projects/${from}`,
+          destination: `${prefix}/projects/${to}`,
+          permanent: true,
+        })),
+      ),
+    ];
   },
 };
 
