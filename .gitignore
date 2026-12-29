@@ -27,6 +27,7 @@ src/routeTree.gen.ts
 *.sw?
 
 .next
+*.tsbuildinfo
 
 # CV build: headless Chromium profile dirs
 cv/prof-*
