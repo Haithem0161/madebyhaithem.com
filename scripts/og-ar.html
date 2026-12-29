@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- The Arabic pages' share picture: src/app/[locale]/opengraph-image.tsx mirrored, because next/og can't draw Arabic.
+     Its words are Hero in messages/ar.json. When they change, change them here too and run `pnpm og`
+     (Chromium, with the Noto Kufi Arabic font installed). -->
+<html lang="ar" dir="rtl">
+  <meta charset="utf-8">
+  <style>
+    body {
+      box-sizing: border-box; width: 1200px; height: 630px; margin: 0; padding: 80px;
+      display: flex; flex-direction: column; justify-content: space-between;
+      background: #f7efe2; color: #7a6e63; font: 25px/1.4 "Noto Kufi Arabic";
+    }
+    h1 { margin: 0; color: #231d18; font-size: 112px; font-weight: 400; line-height: 1.3; }
+    h1 span { color: #3a322a; }
+    footer { display: flex; justify-content: space-between; align-items: flex-end; }
+  </style>
+  <div>هيثم مصطفى</div>
+  <h1>مرحبًا، أنا<br><span>هيثم.</span></h1>
+  <footer>أعمل حاليًا في مصرف آسيا العراق الإسلامي · شريك مؤسس في ردود <img src="../public/logo-dark.png" width="72" height="72" alt=""></footer>
+</html>

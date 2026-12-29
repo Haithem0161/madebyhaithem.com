@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { ProjectDetail } from "./project-detail";
 import { getProject, projects } from "@/lib/projects";
+import { getPathname } from "@/i18n/navigation";
 import { routing, type Locale } from "@/i18n/routing";
 
 export function generateStaticParams() {
@@ -27,7 +28,7 @@ export async function generateMetadata({
   return {
     title: name,
     description: `${name} — ${tagline}. ${t(`items.${project.slug}.summary`)}`,
-    alternates: { canonical: `/projects/${project.slug}` },
+    alternates: { canonical: getPathname({ locale, href: `/projects/${project.slug}` }) },
   };
 }
 

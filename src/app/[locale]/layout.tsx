@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Providers } from "@/providers";
 import { SiteShell } from "@/components/site/site-shell";
+import { getPathname } from "@/i18n/navigation";
 import { routing, localeDirection, type Locale } from "@/i18n/routing";
 import { siteConfig } from "@/lib/site";
 import "../globals.css";
@@ -48,21 +49,15 @@ export async function generateMetadata({
     title: { default: t("title"), template: `%s · ${siteConfig.name}` },
     description: t("description"),
     metadataBase: new URL(siteConfig.url),
+    // No title, description or url here: each page then shares its own instead of the home page's.
     openGraph: {
-      title: t("title"),
-      description: t("description"),
-      url: siteConfig.url,
       siteName: siteConfig.name,
       locale,
       type: "website",
     },
-    twitter: {
-      card: "summary_large_image",
-      title: t("title"),
-      description: t("description"),
-    },
+    twitter: { card: "summary_large_image" },
     alternates: {
-      canonical: "/",
+      canonical: getPathname({ locale, href: "/" }),
       languages: Object.fromEntries(
         routing.locales.map((l) => [l, `/${l === routing.defaultLocale ? "" : l}`]),
       ),

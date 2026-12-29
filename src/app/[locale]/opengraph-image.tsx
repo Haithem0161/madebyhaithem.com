@@ -15,6 +15,13 @@ export default async function OpengraphImage({
   params: Promise<{ locale: Locale }>;
 }) {
   const { locale } = await params;
+
+  // next/og fails on Arabic fonts, so the Arabic picture is drawn ahead of time by `pnpm og`.
+  if (locale === "ar") {
+    const picture = await readFile(join(process.cwd(), "public", "og-ar.png"));
+    return new Response(picture, { headers: { "Content-Type": contentType } });
+  }
+
   const t = await getTranslations({ locale, namespace: "Hero" });
 
   // Dark logo embedded as a data URI so Satori can render it without a network fetch.

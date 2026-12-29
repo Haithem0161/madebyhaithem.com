@@ -18,6 +18,7 @@ pnpm start        # Run production server
 pnpm lint         # ESLint
 pnpm typecheck    # tsc --noEmit
 pnpm cv           # rebuild both CV PDFs from cv/ (Chromium)
+pnpm og           # redraw the Arabic share picture from scripts/og-ar.html (Chromium)
 python3 -I scripts/relief.py public/logo-dark.png public/relief   # regenerate the wall tiles
 ```
 
@@ -48,6 +49,7 @@ python3 -I scripts/relief.py public/logo-dark.png public/relief   # regenerate t
 .
 ├── cv/                                # CV source (en.html, ar.html, print.mjs) -> public/*.pdf via `pnpm cv`
 ├── scripts/relief.py                  # carves the H logo into the wall tiles in public/relief (cv2, numpy, PIL)
+├── scripts/og-ar.html                 # Arabic share picture -> public/og-ar.png via `pnpm og` (words copied from Hero in ar.json)
 ├── messages/                          # next-intl message catalogs
 │   ├── en.json
 │   └── ar.json

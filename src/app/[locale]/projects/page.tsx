@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ProjectsListing } from "@/components/sections/projects-listing";
+import { getPathname } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 
 export async function generateMetadata({
@@ -13,7 +14,7 @@ export async function generateMetadata({
   return {
     title: t("allTitle"),
     description: t("allSubtitle"),
-    alternates: { canonical: "/projects" },
+    alternates: { canonical: getPathname({ locale, href: "/projects" }) },
   };
 }
 

@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "cv": "node cv/print.mjs cv/en.html \"public/Haithem Mustafa CV.pdf\" && node cv/print.mjs cv/ar.html \"public/Haithem Mustafa CV Arabic.pdf\""
+    "cv": "node cv/print.mjs cv/en.html \"public/Haithem Mustafa CV.pdf\" && node cv/print.mjs cv/ar.html \"public/Haithem Mustafa CV Arabic.pdf\"",
+    "og": "chromium-browser --headless --no-sandbox --hide-scrollbars --window-size=1200,630 --screenshot=public/og-ar.png \"file://$PWD/scripts/og-ar.html\""
   },
   "dependencies": {
     "@base-ui/react": "^1.4.1",
