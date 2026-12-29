@@ -40,6 +40,11 @@ const nextConfig: NextConfig = {
       ),
     ];
   },
+  async rewrites() {
+    // A missing top-level file (/x.pdf) would match [locale], and Next lets a CDN keep that 404 for a year.
+    // No page is at /404/x.pdf, so it gets the plain 404, which is never kept. Files that exist are served before this.
+    return [{ source: "/:file([^/]+\\.[^/]+)", destination: "/404/:file" }];
+  },
 };
 
 export default withNextIntl(nextConfig);
