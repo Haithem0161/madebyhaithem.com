@@ -47,8 +47,10 @@ li::marker { color: var(--muted); }
 
 /* Arabic: every Latin term, URL and number with punctuation sits in a <bdi dir="ltr">,
    so the right-to-left text around it cannot reorder it */
-:lang(ar) body { font-size: 8.5pt; line-height: 1.46; }
+:lang(ar) body { font-size: 8.5pt; line-height: 1.44; }
 :lang(ar) h1 { line-height: 1.35; }
 :lang(ar) h2, :lang(ar) h3 { line-height: 1.5; }
 :lang(ar) h3 { margin-top: 5pt; }
+/* right to left, the dot sits 1.5pt further out and the page edge cuts it in half */
+:lang(ar) ul { padding-inline-start: 13pt; }
 :lang(ar) bdi { font-family: "Noto Sans", sans-serif; }

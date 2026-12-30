@@ -16,7 +16,21 @@
 
 <section>
   <h2>Summary</h2>
-  <p>Backend-focused full stack engineer, 4+ years building and running production systems: TypeScript and Rust services on PostgreSQL, React/Next.js front ends and the Linux servers under them. Work spans banking, healthcare, ride-hailing, <span class="nw">e-learning</span> and media monitoring. Co-founded Rdood, an AI customer-service platform.</p>
+  <p>Full stack engineer with 4+ years building and running production systems: TypeScript and Rust services on PostgreSQL, React/Next.js front ends, Android and iPhone apps, and the Linux servers under them. Work spans banking, ERP, biometrics, healthcare, ride-hailing, <span class="nw">e-learning</span> and media. Co-founded Rdood, an AI customer-service platform.</p>
+</section>
+
+<section class="lines">
+  <h2>Skills</h2>
+  <p><b>Backend:</b> TypeScript/Node.js (Fastify, NestJS), C#/.NET, Rust (Axum), Go, Python (FastAPI), PHP (Laravel), REST/OpenAPI</p>
+  <p><b>Data:</b> PostgreSQL (Prisma, Drizzle, SQLx, PostGIS, pgvector), MongoDB, Redis, BullMQ, MinIO/S3</p>
+  <p><b>Frontend:</b> React 19, Next.js, Vue 3 (Inertia), Astro, TanStack, Tailwind CSS, Three.js, GSAP</p>
+  <p><b>Mobile and desktop:</b> Kotlin (Jetpack Compose), Swift (SwiftUI), Flutter, React Native (Expo), Capacitor, Tauri 2, WinForms</p>
+  <p><b>AI and automation:</b> LLM agents with tool calling, MCP servers, n8n, Make, embeddings and vector search, self-hosted speech-to-text, OCR and face recognition (Whisper, InsightFace, PyTorch, ONNX Runtime)</p>
+  <p><b>Security:</b> MFA, WebAuthn, SAML/OpenID SSO, HashiCorp Vault, tamper-evident audit trails</p>
+  <p><b>Infrastructure:</b> Linux, Docker, GitHub Actions, Pacemaker/Corosync, DRBD, nginx, Caddy, Cloudflare Workers, FFmpeg/HLS, OpenTelemetry, Prometheus</p>
+  <p><b>Payments:</b> Stripe, QiCard, Wayl</p>
+  <p><b>Testing:</b> Vitest, Playwright, Pest</p>
+  <p><b>Languages:</b> Arabic (native), English (professional working proficiency)</p>
 </section>
 
 <section>
@@ -26,7 +40,7 @@
   <h3>Full Stack Engineer &amp; IT Systems Administrator · Asia Al-Iraq Islamic Bank <span class="meta">· Full-time · Baghdad · Aug 2026 – Present</span></h3>
   <ul>
     <li>Built WFIS, the bank’s live internal workflow system: it replaced 27 paper request forms with requests routed through the bank’s org chart, signed with a second factor and kept in a tamper-evident audit trail.</li>
-    <li>Rust (Axum) API with 346 OpenAPI endpoints on a 97-table PostgreSQL schema (SQLx), ORY Kratos/Hydra, Vault, MinIO, ClamAV, OpenTelemetry; React 19 web app (Arabic/English) and Capacitor apps for Android and iPhone.</li>
+    <li>Rust (Axum) API with 500+ OpenAPI endpoints on a 163-table PostgreSQL schema (SQLx), ORY Kratos/Hydra, Vault, MinIO, ClamAV, OpenTelemetry; React 19 web app (Arabic/English) and Capacitor apps for Android and iPhone.</li>
     <li>Run WFIS on a two-server failover pair (HPE ProLiant, Pacemaker/Corosync, DRBD sync mirroring, iLO fencing) that switches over in about a minute, with pgBackRest/restic backups; also manage the bank’s network and email server.</li>
     <li>Built NetAudit, a desktop app (Tauri 2, React, Python) that reads the bank’s device configs over SSH, draws the topology, flags issues and simulates traffic (packet trace, reachability, link failures) with Arabic/English reports.</li>
     <li>Rebuilt the bank’s public website (asiabank.iq) from WordPress as an Astro site on Cloudflare Workers: Arabic and English, every old URL kept, and an admin CMS with two-factor sign-in.</li>
@@ -67,15 +81,36 @@
 </section>
 
 <section>
+  <h2>Education</h2>
+  <p><b>BSc Computer Engineering</b> · University of Technology, Baghdad · Jun 2024</p>
+</section>
+
+<section>
   <h2>Projects</h2>
 
   <article>
   <h3>Co-founder &amp; Lead Engineer · Rdood <span class="meta">· rdoodplatform.com · 2026 – Present</span></h3>
   <ul>
     <li>AI agents that answer businesses’ customer chats on WhatsApp, Instagram, Messenger and Telegram, including in Iraqi Arabic: 10,000+ customer conversations a month.</li>
-    <li>Rust (Axum) backend: 250-table PostgreSQL schema with compile-time-checked SQL (SQLx), 40 modules, 900+ OpenAPI endpoints, tenant isolation, WebSockets with Redis pub/sub, Docker and nginx.</li>
-    <li>Rdood’s own AI agent, built in-house: tool calling, prompt caching, per-call cost tracking and human approval for any action that touches money; pgvector and a Python ML service (Whisper, embeddings, CLIP).</li>
-    <li>Built the Arabic-first marketing site (Astro, GSAP).</li>
+    <li>Rust (Axum) backend: 279-table PostgreSQL schema with compile-time-checked SQL (SQLx), 1,000+ OpenAPI endpoints, tenant isolation, WebSockets with Redis pub/sub, Docker and nginx.</li>
+    <li>Native Android (Kotlin, Jetpack Compose) and iPhone (Swift, SwiftUI) apps, live on Google Play and the App Store, after a first version in Flutter; also built the Arabic-first marketing site (Astro, GSAP).</li>
+    <li>Rdood’s own AI agent, built in-house: tool calling, prompt caching, vector search (pgvector) and human approval for any action that touches money; plus an MCP server that lets AI clients work with each user’s own permissions.</li>
+  </ul>
+  </article>
+
+  <article>
+  <h3>Full Stack Developer (freelance) · Noor Al Safana ERP <span class="meta">· 2026 – Present</span></h3>
+  <ul>
+    <li>ERP the company’s staff work in every day: CRM, projects, quotations, finance, warehouse, HR, requests and reports in Arabic and English, with a permission matrix and an audit log.</li>
+    <li>Fastify 5, Drizzle and Next.js on a 126-table PostgreSQL 17 database, tested with Vitest and Playwright; each deploy backs up the data first and rolls itself back if the health check fails.</li>
+  </ul>
+  </article>
+
+  <article>
+  <h3>Developer · Biometric enrollment app <span class="meta">· Windows · 2026</span></h3>
+  <ul>
+    <li>C#/.NET 8 desktop app that enrolls people with five connected devices: fingerprint scanner (flat and rolled prints), iris scanner, camera, document camera and signature pad; it drives the scanners through their native SDKs.</li>
+    <li>Writes ANSI/NIST-ITL (EFT) files with WSQ-compressed prints, the standard format for AFIS fingerprint systems.</li>
   </ul>
   </article>
 
@@ -91,16 +126,15 @@
   <h3>Full Stack Engineer (freelance) · LST Hospital System <span class="meta">· 2026 – Present</span></h3>
   <ul>
     <li>Hospital system used by LST staff, built emergency-first: triage, patient queues, appointments, admissions and beds, pharmacy and chronic prescriptions, ambulance trips and home-care visits.</li>
-    <li>Billing on a ledger (invoices, payments, refunds) and insurance (policies, coverage rules, pre-approvals, claims); Fastify 5 and Next.js 16 in Arabic and English, 156 Prisma models on PostgreSQL, tested with Vitest.</li>
+    <li>Billing on a ledger (invoices, payments, refunds) and insurance (policies, coverage rules, pre-approvals, claims); Fastify 5 and Next.js 16 in Arabic and English, 183 Prisma models on PostgreSQL, tested with Vitest.</li>
   </ul>
   </article>
 
   <article>
   <h3>Backend Developer (freelance) · TAN <span class="meta">· Car marketplace and short-video app · 2025 – Present</span></h3>
   <ul>
-    <li>Backend for 30,000+ registered users: Fastify and TypeScript, 16 modules, 50-table PostgreSQL schema (Prisma).</li>
+    <li>Backend for 30,000+ registered users (Fastify, Prisma, 50-table PostgreSQL schema): WebSocket chat with end-to-end encrypted DMs, FCM/APNs push, Redis/BullMQ feed ranking and QiCard payments.</li>
     <li>Video: one-pass HLS transcoding to 360p–1080p in an isolated FFmpeg worker, multipart S3 uploads, Bunny CDN.</li>
-    <li>WebSocket chat with end-to-end encrypted DMs, FCM/APNs push, Redis/BullMQ feed ranking and QiCard payments.</li>
   </ul>
   </article>
 
@@ -108,7 +142,7 @@
   <h3>Backend Developer (freelance) · Beeb <span class="meta">· Ride-hailing and parcel delivery · 2025 – 2026</span></h3>
   <ul>
     <li>Rust (Axum) backend in 18 modules for a ride-hailing app with 2,100+ registered drivers: PostGIS zone matching, <span class="nw">self-hosted</span> OSRM routing and real-time trip dispatch over WebSockets with Redis pub/sub.</li>
-    <li>Fares by distance, time and zone, scheduled multi-stop trips, a wallet ledger for card and cash, driver onboarding with document checks, and parcel delivery.</li>
+    <li>Fares by distance, time and zone, scheduled multi-stop trips, a wallet ledger for card and cash, and driver onboarding.</li>
   </ul>
   </article>
 
@@ -116,7 +150,7 @@
   <h3>Lead Developer · IraqView <span class="meta">· iraqview.com · 2026</span></h3>
   <ul>
     <li>Led a team of 3 on a platform where Iraqi people and businesses order design and marketing services and buy a smart digital business card: a nine-state order engine with per-order chat, files, revisions and staged payments.</li>
-    <li>Laravel 13, Inertia and Vue 3, PostgreSQL, Redis, MinIO and Reverb (WebSockets); Arabic, English and Kurdish, IQD and USD; 57 tables, tested with Pest.</li>
+    <li>Laravel 13, Inertia, Vue 3, PostgreSQL, Redis, MinIO and WebSockets; Arabic, English and Kurdish; tested with Pest.</li>
   </ul>
   </article>
 
@@ -131,41 +165,18 @@
   <article>
   <h3>Full Stack Engineer (freelance) · Lussano Piano Center <span class="meta">· Baghdad · 2026 – Present, in development</span></h3>
   <ul>
-    <li>One system to replace the academy’s WordPress site: website, piano course platform, QR and GPS check-ins that unlock the next chapter, booking, a shop with Wayl payments, and an admin that staff run from their phones.</li>
-    <li>Rust (Axum, SQLx) API with 389 OpenAPI endpoints on 86 tables; a Rust media worker turns lessons into AES-encrypted HLS with a forensic watermark per student, so a leaked copy names the account behind it.</li>
+    <li>Website, piano course platform, booking and a shop with Wayl payments, on a Rust (Axum, SQLx) API with 389 endpoints and 86 tables; lessons stream as AES-encrypted HLS, watermarked per student so a leak can be traced.</li>
   </ul>
   </article>
 
   <article>
   <h3>Full Stack Developer (freelance) · Heidi Mind Care, UK <span class="meta">· heidimindcare.co.uk · 2026</span></h3>
   <ul>
-    <li>Site for a UK therapy practice: online booking from availability rules, Stripe payments, enquiries, a blog and an admin CRM for clients, notes and appointments; Fastify 5 and Next.js 16, in English and Arabic.</li>
+    <li>Therapy practice site in English and Arabic: online booking, Stripe payments and an admin CRM; Fastify 5, Next.js 16.</li>
   </ul>
   </article>
 
   <p class="more"><b>All my work and projects, with case studies:</b> <a href="https://madebyhaithem.com">madebyhaithem.com</a></p>
-</section>
-
-<section class="lines">
-  <h2>Skills</h2>
-  <p><b>Backend:</b> TypeScript/Node.js (Fastify, NestJS), Rust (Axum), Python (FastAPI), PHP (Laravel), REST/OpenAPI, WebSockets</p>
-  <p><b>AI and ML:</b> LLM agents with tool calling, embeddings and vector search, self-hosted speech-to-text, OCR and face recognition (Whisper, InsightFace, PyTorch, ONNX Runtime)</p>
-  <p><b>Data:</b> PostgreSQL (Prisma, SQLx, PostGIS, pgvector), Redis, BullMQ, MinIO/S3</p>
-  <p><b>Frontend:</b> React 19, Next.js, Vue 3 (Inertia), Astro, TanStack, Tailwind CSS, Three.js, GSAP</p>
-  <p><b>Mobile and desktop:</b> Capacitor (Android, iOS), Tauri 2</p>
-  <p><b>Payments:</b> Stripe, QiCard, Wayl</p>
-  <p><b>Infrastructure:</b> Linux, Docker, Pacemaker/Corosync, DRBD, nginx, Caddy, Cloudflare Workers, FFmpeg/HLS, OpenTelemetry, Prometheus</p>
-  <p><b>Testing:</b> Vitest, Pest</p>
-</section>
-
-<section class="lines">
-  <h2>Languages</h2>
-  <p>Arabic (native) · English (professional working proficiency)</p>
-</section>
-
-<section>
-  <h2>Education</h2>
-  <p><b>BSc Computer Engineering</b> · University of Technology, Baghdad · Jun 2024</p>
 </section>
 
 </body>
